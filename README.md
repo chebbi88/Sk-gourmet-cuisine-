@@ -4,6 +4,10 @@
 
 Mediterranean-led private dining, cooked in your home.
 
+![Ceviche cups](images/ceviche-cups.jpg)
+![Herb lamb skewers](images/herb-lamb-skewers.jpg)
+![Apple crumble](images/apple-crumble.jpg)
+
 Chef Sami Chebbi is an internationally trained chef with more than 25 years of experience across luxury hotels, VIP catering, and private households. Every menu is built around your occasion, your guests, and any dietary needs at the table.
 
 ## Services
