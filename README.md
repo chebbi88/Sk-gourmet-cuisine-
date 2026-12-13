@@ -2,6 +2,8 @@
 
 ## By Chef Sami Chebbi
 
+### Serving New Jersey, PA and New York
+
 Mediterranean-led private dining, cooked in your home.
 
 ![Ceviche cups](images/ceviche-cups.svg)
@@ -71,11 +73,17 @@ A Mediterranean holiday menu, as an example. Your menu will be written for your 
 
 ## Service area
 
-New Jersey, Princeton, Philadelphia, and New York.
+**Serving New Jersey, PA and New York.**
+
+## Private dinner pricing
+
+- **5 guests — $700**
+- **10 guests — $1,500**
+- **20 guests — $2,500**
+
+Groceries are charged separately at cost. Other guest counts and events are by custom quote, based on the menu and service style.
 
 ## Book a dinner
 
-Pricing is by custom quote, based on the menu, guest count, and service style.
-
 - **Phone:** +1 931 338 5557
-- **Email:** [chebbi88@gmail.com](mailto:chebbi88@gmail.com)
+- **Email:** [skgourmetcuisine33@gmail.com](mailto:skgourmetcuisine33@gmail.com)
